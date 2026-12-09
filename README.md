@@ -1,5 +1,9 @@
 <div align="center">
 
+
+Uploading AssetPulse-Launch-24s.mp4…
+      
+
 # 📦 AssetPulse — QR & Barcode Equipment Inventory Tracker
 
 **Stop tracking critical hardware in scattered spreadsheets.**  
