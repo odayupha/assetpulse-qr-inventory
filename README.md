@@ -5,16 +5,15 @@ https://github.com/user-attachments/assets/222d230f-483c-4d59-886f-ef85336e9594
 
 
       
-
 # 📦 AssetPulse — QR & Barcode Equipment Inventory Tracker
 
 **Stop tracking critical hardware in scattered spreadsheets.**  
 A modern, self-hosted equipment inventory and custody audit system featuring real-time valuation, browser-based printable QR sticker sheets, and an installable Mobile PWA camera scanner.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-tracker-woad.vercel.app/)
-[![Get Source Code](https://img.shields.io/badge/Get_Source_Code-Gumroad_(25%25_OFF)-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://2825790441057.gumroad.com/l/assetpulse-pro/LAUNCH25)
+[![Get Source Code](https://img.shields.io/badge/Get_Source_Code-Gumroad_(25%25_OFF)-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://kanaworks.gumroad.com/l/assetpulse-pro/LAUNCH25)
 
-> 🎉 **Launch Week Special:** Get **25% OFF** (limited to the first 10 buyers) with code **`LAUNCH25`** — automatically applied via [this link](https://2825790441057.gumroad.com/l/assetpulse-pro/LAUNCH25)!
+> 🎉 **Launch Week Special:** Get **25% OFF** (limited to the first 10 buyers) with code **`LAUNCH25`** — automatically applied via [this link](https://kanaworks.gumroad.com/l/assetpulse-pro/LAUNCH25)!
 
 </div>
 
@@ -56,10 +55,16 @@ A modern, self-hosted equipment inventory and custody audit system featuring rea
 Choose the package that fits your workflow on Gumroad:
 
 1. **Standard Edition ($24):** Complete Next.js + Prisma + PostgreSQL source code, printable QR label engine, mobile PWA scanner, and setup documentation.
-2. **Pro Edition ($49 — [$36.75 with `LAUNCH25`](https://2825790441057.gumroad.com/l/assetpulse-pro/LAUNCH25)):** Everything in Standard + commercial client usage rights, multi-driver cloud storage adapters (S3, Cloudflare R2, Vercel Blob), and priority updates.
+2. **Pro Edition ($49 — [$36.75 with `LAUNCH25`](https://kanaworks.gumroad.com/l/assetpulse-pro/LAUNCH25)):** Everything in Standard + commercial client usage rights, multi-driver cloud storage adapters (S3, Cloudflare R2, Vercel Blob), and priority updates.
 3. **Done-For-You Setup + Pro ($99):** Full Pro Edition source code **plus** complete deployment and database configuration on your own Vercel + Neon Postgres accounts within 24–48 hours.
 
-👉 **[Explore Live Demo](https://qr-tracker-woad.vercel.app/)** | **[Get AssetPulse on Gumroad (25% OFF Applied)](https://2825790441057.gumroad.com/l/assetpulse-pro/LAUNCH25)**
+👉 **[Explore Live Demo](https://qr-tracker-woad.vercel.app/)** | **[Get AssetPulse on Gumroad (25% OFF Applied)](https://kanaworks.gumroad.com/l/assetpulse-pro/LAUNCH25)**
+
+---
+
+<div align="center">
+  <sub>Built by <strong>KanaWorks Studio</strong> • Need custom automation or deployment support? Reach out via Gumroad.</sub>
+</div>
 
 ---
 
